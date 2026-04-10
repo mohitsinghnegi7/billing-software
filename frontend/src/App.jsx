@@ -1,6 +1,6 @@
 import { Route, Routes } from 'react-router-dom'
 import './App.css'
-import MenuBar from './components/MenuBar'
+import MenuBar from './components/menuBar/MenuBar'
 import Dashboard from './pages/dashboard/Dashboard.jsx'
 import ManageCategory from './pages/manageCategory/ManageCategory.jsx'
 import ManageItems from './pages/manageItems/ManageItems.jsx'
